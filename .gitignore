@@ -27,3 +27,7 @@ venv/
 .ipynb_checkpoints/
 node_modules/
 *.pyd
+
+.secrets.baseline
+docs/codebase-notes.md
+docs/superpowers/
